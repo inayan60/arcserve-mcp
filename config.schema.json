@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Laboratory configuration reference (not loaded automatically)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "transport",
+    "host",
+    "username",
+    "identity_file",
+    "known_hosts_file",
+    "restore_enabled"
+  ],
+  "properties": {
+    "transport": {
+      "const": "offline-demo"
+    },
+    "host": {
+      "type": "string",
+      "maxLength": 0
+    },
+    "username": {
+      "type": "string",
+      "maxLength": 0
+    },
+    "identity_file": {
+      "type": "string",
+      "maxLength": 0
+    },
+    "known_hosts_file": {
+      "type": "string",
+      "maxLength": 0
+    },
+    "restore_enabled": {
+      "const": false
+    }
+  }
+}

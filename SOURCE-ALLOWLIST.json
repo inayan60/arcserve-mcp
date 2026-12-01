@@ -1,0 +1,23 @@
+{
+  "files": [
+    "arcserve_mcp/__init__.py",
+    "arcserve_mcp/backup.py",
+    "arcserve_mcp/backup_catalog.py",
+    "arcserve_mcp/contracts.py",
+    "arcserve_mcp/recovery.py",
+    "arcserve_mcp/restore.py",
+    "arcserve_mcp/server.py",
+    "arcserve_mcp/service.py",
+    "arcserve_mcp/transport.py",
+    "requirements.txt",
+    "tests/test_backup_catalog.py",
+    "tests/test_recovery.py",
+    "tests/test_restore.py",
+    "tests/test_server.py",
+    "tests/test_service.py",
+    "tests/test_transport.py",
+    "tests/test_udp.py",
+    "arcserve_mcp/udp.py"
+  ],
+  "excluded": "Workers, deployment files, operational documentation, runtime configuration and evidence are not part of this distribution."
+}

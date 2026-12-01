@@ -1,0 +1,8 @@
+{
+  "transport": "offline-demo",
+  "host": "",
+  "username": "",
+  "identity_file": "",
+  "known_hosts_file": "",
+  "restore_enabled": false
+}
