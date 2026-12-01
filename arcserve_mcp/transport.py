@@ -61,9 +61,9 @@ class SshWorkerTransport:
         command = [self._ssh_executable, '-F', '/dev/null', '-i', self._identity_file,
                    '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes',
                    '-o', 'StrictHostKeyChecking=yes', '-o', 'ConnectTimeout=10',
-                   '-o', 'HostKeyAlias=demo-server.invalid',
+                   '-o', 'HostKeyAlias=backup.example.invalid',
                    '-o', 'UserKnownHostsFile=' + self._known_hosts_file,
-                   'demo_reader@demo-server.invalid', 'arcserve-mcp']
+                   'demo_reader@backup.example.invalid', 'arcserve-mcp']
         try:
             result = self._runner(command, input=json.dumps({'operation': operation, 'params': params}).encode('utf-8'),
                                   capture_output=True, timeout=140, shell=False)

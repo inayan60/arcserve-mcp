@@ -23,7 +23,7 @@ class WorkerTransportTest(unittest.TestCase):
         transport = SshWorkerTransport(runner=runner)
         self.assertEqual(transport.call('backup_jobs_list', {}), {'rows': []})
         args, kwargs = runner.call_args
-        self.assertEqual(args[0][-2:], ['demo_reader@demo-server.invalid', 'arcserve-mcp'])
+        self.assertEqual(args[0][-2:], ['demo_reader@backup.example.invalid', 'arcserve-mcp'])
         self.assertIn('StrictHostKeyChecking=yes', args[0])
         self.assertIn('IdentitiesOnly=yes', args[0])
         self.assertEqual(json.loads(kwargs['input']), {'operation': 'backup_jobs_list', 'params': {}})
